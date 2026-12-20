@@ -1,6 +1,6 @@
 ## Reversible Learning
 
-![Visits](https://hits.sh/github.com/vmsaif/reversibleLearning.svg?label=Visits&color=100b75)
+![Visits](https://hits.sh/github.com/afkdojo/reversibleLearning.svg?label=Visits&color=100b75)
 
 **Reversible Learning** is a comprehensive study application tailored for students and lifelong learners. It's designed to assist users in organizing class notes across multiple subjects, archiving past questions, and ensuring that knowledge remains accessible for future reference.
 
@@ -26,8 +26,8 @@ Reversible Learning operates on a three-tier architecture:
 - Syed Ali Ahsen Muhammad Jafry
 
 ### Key Documents
-- [Vision Statement](https://github.com/vmsaif/reversibleLearning/blob/master/VISION.md)
-- [Architecture Overview](https://github.com/vmsaif/reversibleLearning/blob/master/Documents/Architecture.md)
+- [Vision Statement](https://github.com/afkdojo/reversibleLearning/blob/master/VISION.md)
+- [Architecture Overview](https://github.com/afkdojo/reversibleLearning/blob/master/Documents/Architecture.md)
 
 ### Getting Started
 
@@ -41,7 +41,7 @@ Reversible Learning operates on a three-tier architecture:
 3. Run the following command:
 
 ```bash
-git clone https://github.com/vmsaif/reversibleLearning.git
+git clone https://github.com/afkdojo/reversibleLearning.git
 ```
 
 #### Setting Up
